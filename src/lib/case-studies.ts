@@ -61,16 +61,4 @@ export const PROJECTS: CaseStudy[] = [
     href: "https://breakoff.io",
     external: true,
   },
-  {
-    title: "StudioSelf",
-    description:
-      "An AI photo and video studio for personal brands. Upload a face reference, pick a look or a motion, and the studio returns polished content that stays on brand. Solo build. Multiple AI models orchestrated under the hood.",
-    devices: {
-      leftLaptop: "/images/case-studies/Studioself/desktop-photo.png",
-      phone: "/images/case-studies/Studioself/mobile.png",
-      rightLaptop: "/images/case-studies/Studioself/desktop-video.png",
-    },
-    href: "https://studioself.io",
-    external: true,
-  },
 ];
