@@ -2,6 +2,7 @@ import CaseStudyLayout from "@/components/case-study/CaseStudyLayout";
 import type { Slide } from "@/components/case-study/types";
 
 export const metadata = {
+  alternates: { canonical: "/case-study/shop-on-live-video" },
   title: "Shop on Live Video · Verb | Michael Davis",
   description:
     "Sr. Design Manager at Verb. Led six designers to ship a live video commerce product under a pandemic-disrupted timeline.",

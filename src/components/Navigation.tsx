@@ -4,7 +4,28 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-export default function Navigation() {
+type NavLink = { label: string; href: string; external?: boolean };
+
+const STUDIO_LINKS: NavLink[] = [
+  { label: "Services", href: "/#services" },
+  { label: "Portfolio", href: "/portfolio" },
+  { label: "Pricing", href: "/#pricing" },
+  { label: "Contact", href: "/#contactme" },
+];
+
+// Nav for /portfolio and case studies: serves hiring managers and clients.
+const PORTFOLIO_LINKS: NavLink[] = [
+  { label: "Portfolio", href: "/portfolio" },
+  { label: "Services", href: "/#services" },
+  { label: "Resume", href: "/Michael_Davis_Resume.pdf", external: true },
+  { label: "LinkedIn", href: "https://linkedin.com/in/michaelausdavis", external: true },
+  { label: "Email", href: "mailto:michaelaustindavis@icloud.com" },
+];
+
+export default function Navigation({
+  variant = "studio",
+}: { variant?: "studio" | "portfolio" } = {}) {
+  const links = variant === "portfolio" ? PORTFOLIO_LINKS : STUDIO_LINKS;
   const [open, setOpen] = useState(false);
   const hamburgerRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -119,30 +140,27 @@ export default function Navigation() {
 
       {/* Desktop nav links */}
       <div className="hidden md:flex items-center gap-10">
-        <Link
-          href="/#services"
-          className="text-neutral-900 text-xs font-normal uppercase tracking-[0.2em] hover:opacity-60 transition-opacity"
-        >
-          Services
-        </Link>
-        <Link
-          href="/#process"
-          className="text-neutral-900 text-xs font-normal uppercase tracking-[0.2em] hover:opacity-60 transition-opacity"
-        >
-          How it works
-        </Link>
-        <Link
-          href="/#pricing"
-          className="text-neutral-900 text-xs font-normal uppercase tracking-[0.2em] hover:opacity-60 transition-opacity"
-        >
-          Pricing
-        </Link>
-        <Link
-          href="/#contactme"
-          className="text-neutral-900 text-xs font-normal uppercase tracking-[0.2em] hover:opacity-60 transition-opacity"
-        >
-          Contact
-        </Link>
+        {links.map((l) =>
+          l.external ? (
+            <a
+              key={l.label}
+              href={l.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-neutral-900 text-xs font-normal uppercase tracking-[0.2em] hover:opacity-60 transition-opacity"
+            >
+              {l.label}
+            </a>
+          ) : (
+            <Link
+              key={l.label}
+              href={l.href}
+              className="text-neutral-900 text-xs font-normal uppercase tracking-[0.2em] hover:opacity-60 transition-opacity"
+            >
+              {l.label}
+            </Link>
+          ),
+        )}
       </div>
 
       {/* Mobile hamburger */}
@@ -184,34 +202,29 @@ export default function Navigation() {
           open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
-        <Link
-          href="/#services"
-          onClick={close}
-          className="text-neutral-900 text-sm font-normal uppercase tracking-[0.2em]"
-        >
-          Services
-        </Link>
-        <Link
-          href="/#process"
-          onClick={close}
-          className="text-neutral-900 text-sm font-normal uppercase tracking-[0.2em]"
-        >
-          How it works
-        </Link>
-        <Link
-          href="/#pricing"
-          onClick={close}
-          className="text-neutral-900 text-sm font-normal uppercase tracking-[0.2em]"
-        >
-          Pricing
-        </Link>
-        <Link
-          href="/#contactme"
-          onClick={close}
-          className="text-neutral-900 text-sm font-normal uppercase tracking-[0.2em]"
-        >
-          Contact
-        </Link>
+        {links.map((l) =>
+          l.external ? (
+            <a
+              key={l.label}
+              href={l.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={close}
+              className="text-neutral-900 text-sm font-normal uppercase tracking-[0.2em]"
+            >
+              {l.label}
+            </a>
+          ) : (
+            <Link
+              key={l.label}
+              href={l.href}
+              onClick={close}
+              className="text-neutral-900 text-sm font-normal uppercase tracking-[0.2em]"
+            >
+              {l.label}
+            </Link>
+          ),
+        )}
       </div>
     </nav>
   );

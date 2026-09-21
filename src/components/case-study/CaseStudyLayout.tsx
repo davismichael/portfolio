@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 import Navigation from "@/components/Navigation";
 import PresentationMode from "@/components/case-study/PresentationMode";
 import type { Slide } from "@/components/case-study/types";
-import { BOOKING_URL } from "@/lib/services";
 
 interface ImageItem {
   src: string;
@@ -123,7 +122,7 @@ export default function CaseStudyLayout({
     <main id="main" className="min-h-screen bg-white overflow-x-clip">
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: "#f4f3ee" }}>
-        <Navigation />
+        <Navigation variant="portfolio" />
         {/* Accent stripe at the very top, using the case study's color */}
         <div
           aria-hidden
@@ -138,7 +137,7 @@ export default function CaseStudyLayout({
             className="flex items-center justify-between gap-3 mb-12"
           >
             <Link
-              href="/#my-work"
+              href="/portfolio"
               onClick={handleBack}
               className="inline-flex items-center gap-2 text-neutral-500 hover:text-neutral-900 text-xs font-medium uppercase tracking-[0.15em] transition-colors group"
             >
@@ -490,35 +489,31 @@ export default function CaseStudyLayout({
             className="text-neutral-900 font-bold leading-tight tracking-tight mb-4"
             style={{ fontSize: "clamp(26px, 3.4vw, 40px)" }}
           >
-            Tell me what you&rsquo;re building.
+            Want to talk about this work?
           </h2>
           <p className="text-neutral-600 text-lg mb-8 max-w-lg">
-            Pick a time. You leave with a price and a start date.
+            Hiring for a product design role, or have something you want built? Email is the fastest way to reach me.
           </p>
 
           <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
-            {BOOKING_URL && (
-              <a
-                href={BOOKING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-neutral-900 text-white rounded-full px-8 py-3.5 font-semibold text-sm uppercase tracking-[0.15em] transition-all duration-200 hover:bg-neutral-800"
-              >
-                Book a fit call
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
-                  <path
-                    d="M3 8H13M13 8L9 4M13 8L9 12"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-              </a>
-            )}
+            <a
+              href="mailto:michaelaustindavis@icloud.com"
+              className="inline-flex items-center gap-2 bg-neutral-900 text-white rounded-full px-8 py-3.5 font-semibold text-sm uppercase tracking-[0.15em] transition-all duration-200 hover:bg-neutral-800"
+            >
+              Email me
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
+                <path
+                  d="M3 8H13M13 8L9 4M13 8L9 12"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </a>
 
             <Link
-              href="/#my-work"
+              href="/portfolio"
               onClick={handleBack}
               className="text-neutral-500 hover:text-neutral-900 text-sm font-medium uppercase tracking-[0.15em] transition-colors"
             >

@@ -4,6 +4,7 @@ import { isUnlocked } from "@/lib/case-study-auth";
 import type { Slide } from "@/components/case-study/types";
 
 export const metadata = {
+  alternates: { canonical: "/case-study/new-product" },
   title: "AI Product (In Progress) | Michael Davis",
   description: "Case study in progress. Available on request.",
   robots: { index: false, follow: false },

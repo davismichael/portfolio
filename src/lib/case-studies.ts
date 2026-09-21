@@ -11,7 +11,7 @@ const ALL_WORK: CaseStudy[] = [
   {
     title: "AI Automation",
     description:
-      "Strider's first AI-assisted RFI system, cutting analyst turnaround from two weeks to under 24 hours.",
+      "Redesigned Strider's RFI research tool to run on AI, cutting turnaround from 14 days to under 24 hours.",
     image: "/images/case-studies/rfi-automation/nobg/hero-opaque.png",
     href: "/case-study/rfi-automation",
   },
@@ -41,7 +41,7 @@ const ALL_WORK: CaseStudy[] = [
   {
     title: "Shop on Live Video",
     description:
-      "Live video commerce. Led six designers under a pandemic-disrupted timeline.",
+      "Live video commerce, shipped with a team of 5 on a pandemic disrupted timeline.",
     image: "/images/case-studies/shop-on-live-video.png",
     href: "/case-study/shop-on-live-video",
   },

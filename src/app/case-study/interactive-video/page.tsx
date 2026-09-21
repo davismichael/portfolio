@@ -2,6 +2,7 @@ import CaseStudyLayout from "@/components/case-study/CaseStudyLayout";
 import type { Slide } from "@/components/case-study/types";
 
 export const metadata = {
+  alternates: { canonical: "/case-study/interactive-video" },
   title: "Interactive Video · Verb | Michael Davis",
   description:
     "Sr. Product Designer on the post-acquisition integration of nFusz interactive video into Verb's CRM. Designed shoppable, actionable video for white-label distributors.",

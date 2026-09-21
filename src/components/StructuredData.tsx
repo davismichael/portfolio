@@ -55,7 +55,7 @@ export default function StructuredData() {
     alternateName: "Michael A. Davis",
     jobTitle: "Product designer and developer",
     description:
-      "Senior product design leader with 15+ years shipping software. Builds mobile and web apps end to end. Shipped BreakOff to the App Store solo. Previously led design at Strider Technologies, ArbiterSports, Verb, WISEcode, and Mountain Crane.",
+      "Senior product design leader with 12+ years shipping software. Builds mobile and web apps end to end. Shipped BreakOff to the App Store solo. Previously led design at Strider Technologies, ArbiterSports, Verb, WISEcode, and Mountain Crane.",
     url: BASE,
     worksFor: { "@id": `${BASE}/#business` },
     address: { "@type": "PostalAddress", addressLocality: "Salt Lake City", addressRegion: "UT", addressCountry: "US" },

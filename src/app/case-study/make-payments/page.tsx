@@ -2,6 +2,7 @@ import CaseStudyLayout from "@/components/case-study/CaseStudyLayout";
 import type { Slide } from "@/components/case-study/types";
 
 export const metadata = {
+  alternates: { canonical: "/case-study/make-payments" },
   title: "Make Payments · ArbiterSports | Michael Davis",
   description:
     "Lead UX design for a mobile payment solution helping Athletic Directors pay game officials on the field.",

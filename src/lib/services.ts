@@ -201,7 +201,7 @@ export const BOOKING_URL = "https://cal.com/davismakes/fit-call";
 // a shipped result rather than a term of business. `href` makes a stat a link
 // through to the case study that backs it up.
 export const STATS: { value: string; label: string; href?: string }[] = [
-  { value: "15+", label: "years shipping product" },
+  { value: "12+", label: "years shipping product" },
   {
     value: "<24 hrs",
     label: "analyst turnaround at Strider, down from two weeks",

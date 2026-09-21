@@ -2,6 +2,7 @@ import CaseStudyLayout from "@/components/case-study/CaseStudyLayout";
 import type { Slide } from "@/components/case-study/types";
 
 export const metadata = {
+  alternates: { canonical: "/case-study/rfi-automation" },
   title: "AI Automation · Strider Technologies | Michael Davis",
   description:
     "Strider's first AI-assisted Request for Information system. Cut analyst turnaround from two weeks to under 24 hours. As Director of Product Design, led the end-to-end design.",
@@ -196,7 +197,7 @@ export default function RfiAutomationPage() {
             {
               src: "/images/case-studies/rfi-automation/workflow-original.png",
               alt: "Original RFI workflow before redesign",
-              caption: "The original workflow before redesign.",
+              caption: "The two request types clients can choose from.",
             },
           ],
         },
@@ -282,7 +283,7 @@ export default function RfiAutomationPage() {
             {
               src: "/images/case-studies/rfi-automation/workflow-new.png",
               alt: "Redesigned RFI workflow with Spark and analyst paths",
-              caption: "The redesigned workflow with both Spark and analyst paths.",
+              caption: "Discovery mapping: what Spark analyzes and what users can do after autofill.",
             },
           ],
         },
@@ -310,6 +311,32 @@ export default function RfiAutomationPage() {
           type: "text",
           content: [
             "This allowed clients to gradually experiment with AI without bending their internal policies.",
+          ],
+        },
+
+        // Designing for trust
+        {
+          title: "Designing for trust",
+          type: "text",
+          content: [
+            "Spark made requests fast. Getting skeptical investigators to actually use it took four rules that shaped every screen:",
+          ],
+        },
+        {
+          title: "",
+          type: "list",
+          content: [
+            "**Show what the AI did.** Spark requests are labeled everywhere they appear, so nobody mistakes AI output for analyst work.",
+            "**Let people change it.** Every AI generated request is editable before it's submitted, so the client still owns the request.",
+            "**Always leave a way out.** The analyst path sits right next to Spark, one click away, with no penalty for choosing it.",
+            "**No surprises.** Turnaround estimates and credit costs are visible before anyone commits.",
+          ],
+        },
+        {
+          title: "",
+          type: "text",
+          content: [
+            "That's what moved AI hesitancy from about **60% to 45%**. Some client legal teams even revised their internal AI policies after seeing Spark catch risks their teams had missed.",
           ],
         },
 
@@ -517,32 +544,6 @@ export default function RfiAutomationPage() {
             {
               src: "/videos/case-studies/rfi-automation/rfi.mp4",
               caption: "The full RFI workflow in the shipped product.",
-            },
-          ],
-        },
-
-        // The result, in the DesignMe shape: big numbers, no prose.
-        {
-          title: "The result",
-          type: "stats",
-          content: "",
-          stats: [
-            {
-              value: "Under 24 hours",
-              label: "Down from roughly 14 days, on every client request for information",
-            },
-            {
-              value: "45% faster to submit",
-              label: "Measured against the manual, out-of-product process it replaced",
-            },
-            {
-              value: "15 points of AI hesitancy removed",
-              label:
-                "Client resistance to AI on investigation data fell from about 60% to about 45%",
-            },
-            {
-              value: "New revenue line",
-              label: "Spark-generated requests drove adoption of Spark credit purchases",
             },
           ],
         },
