@@ -17,7 +17,7 @@ const STUDIO_LINKS: NavLink[] = [
 const PORTFOLIO_LINKS: NavLink[] = [
   { label: "Portfolio", href: "/portfolio" },
   { label: "Services", href: "/#services" },
-  { label: "Resume", href: "/Michael_Davis_Resume.pdf", external: true },
+  { label: "Resume", href: "/resume", external: true },
   { label: "LinkedIn", href: "https://linkedin.com/in/michaelausdavis", external: true },
   { label: "Email", href: "mailto:michaelaustindavis@icloud.com" },
 ];

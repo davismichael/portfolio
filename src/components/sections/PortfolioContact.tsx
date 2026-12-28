@@ -24,7 +24,7 @@ export default function PortfolioContact() {
             Email me
           </a>
           <a
-            href="/Michael_Davis_Resume.pdf"
+            href="/resume"
             target="_blank"
             rel="noopener noreferrer"
             className="text-neutral-500 hover:text-neutral-900 text-sm font-medium uppercase tracking-[0.15em] transition-colors"
