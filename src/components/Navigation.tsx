@@ -16,7 +16,6 @@ const STUDIO_LINKS: NavLink[] = [
 // Nav for /portfolio and case studies: serves hiring managers and clients.
 const PORTFOLIO_LINKS: NavLink[] = [
   { label: "Portfolio", href: "/portfolio" },
-  { label: "Services", href: "/#services" },
   { label: "Resume", href: "/resume", external: true },
   { label: "LinkedIn", href: "https://linkedin.com/in/michaelausdavis", external: true },
   { label: "Email", href: "mailto:michaelaustindavis@icloud.com" },
@@ -26,6 +25,8 @@ export default function Navigation({
   variant = "studio",
 }: { variant?: "studio" | "portfolio" } = {}) {
   const links = variant === "portfolio" ? PORTFOLIO_LINKS : STUDIO_LINKS;
+  // Portfolio pages never lead to the freelance home page.
+  const home = variant === "portfolio" ? "/portfolio" : "/";
   const [open, setOpen] = useState(false);
   const hamburgerRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
@@ -119,7 +120,7 @@ export default function Navigation({
   return (
     <nav className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-4 md:py-5 bg-white">
       {/* Logo. Wordmark on desktop, monogram on mobile. */}
-      <Link href="/" aria-label="Davis Makes home" onClick={close} className="flex items-center">
+      <Link href={home} aria-label={variant === "portfolio" ? "Michael Davis portfolio" : "Davis Makes home"} onClick={close} className="flex items-center">
         <Image
           src="/brand/davismakes-monogram.png"
           alt=""

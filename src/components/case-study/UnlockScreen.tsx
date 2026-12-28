@@ -45,7 +45,7 @@ export default function UnlockScreen({
   return (
     <main id="main" className="min-h-screen" style={{ background: "#f4f3ee" }}>
       <section className="relative overflow-hidden min-h-screen" style={{ background: "#f4f3ee" }}>
-        <Navigation />
+        <Navigation variant="portfolio" />
 
         <div
           className={`relative mx-auto px-4 sm:px-8 pt-32 pb-20 md:pt-40 ${
@@ -58,7 +58,7 @@ export default function UnlockScreen({
             transition={{ duration: 0.4 }}
           >
             <Link
-              href="/#my-work"
+              href="/portfolio"
               className="inline-flex items-center gap-2 text-neutral-500 hover:text-neutral-900 text-xs font-medium uppercase tracking-[0.15em] transition-colors mb-12 group"
             >
               <svg
