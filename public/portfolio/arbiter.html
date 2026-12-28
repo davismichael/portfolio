@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arbiter, mobile payments | Michael Davis</title><meta name="description" content="How school athletic directors pay game officials from a phone, before anyone leaves the gym."><link rel="canonical" href="https://davismakes.com/portfolio/arbiter"><meta property="og:type" content="website"><meta property="og:url" content="https://davismakes.com/portfolio/arbiter"><meta property="og:site_name" content="Michael Davis"><meta property="og:title" content="Arbiter, mobile payments | Michael Davis"><meta property="og:description" content="How school athletic directors pay game officials from a phone, before anyone leaves the gym."><meta property="og:image" content="https://davismakes.com/portfolio/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<title>Arbiter, mobile payments - Michael Davis</title><meta name="description" content="How school athletic directors pay game officials from a phone, before anyone leaves the gym."><link rel="canonical" href="https://davismakes.com/portfolio/arbiter"><meta property="og:type" content="website"><meta property="og:url" content="https://davismakes.com/portfolio/arbiter"><meta property="og:site_name" content="Michael Davis"><meta property="og:title" content="Arbiter, mobile payments - Michael Davis"><meta property="og:description" content="How school athletic directors pay game officials from a phone, before anyone leaves the gym."><meta property="og:image" content="https://davismakes.com/portfolio/img/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath fill=%22%23fff%22 d=%22M9 0H55a9 9 0 0 1 9 9V55a9 9 0 0 1-9 9H9a9 9 0 0 1-9-9V9a9 9 0 0 1 9-9Z%22/%3E%3Cpath fill=%22%23000%22 d=%22M12.85 9H31.25A23 23 0 0 1 31.25 55H30.1A2.3 2.3 0 0 1 27.8 52.7V44.65A2.3 2.3 0 0 1 30.1 42.35H31.25A10.35 10.35 0 0 0 31.25 21.65H25.5A2.3 2.3 0 0 0 23.2 23.95V35.45A2.3 2.3 0 0 1 20.9 37.75H12.85A2.3 2.3 0 0 1 10.55 35.45V11.3A2.3 2.3 0 0 1 12.85 9Z%22/%3E%3Crect x=%2210.55%22 y=%2242.35%22 width=%2212.65%22 height=%2212.65%22 rx=%222.3%22 fill=%22%23c14c21%22/%3E%3C/svg%3E">
 
 
@@ -85,6 +85,8 @@ const show=()=>{
   v.querySelector('nav [aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});
 };
 addEventListener('hashchange',show);show();
+// a link to the page you are already on goes back to its top
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash&&document.getElementById('v-'+a.hash.slice(1)))scrollTo(0,0)});
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const vids=[...document.querySelectorAll('video')];let off=still;
 const io=new IntersectionObserver(es=>es.forEach(e=>{e.target._in=e.isIntersecting;!off&&e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.2});
