@@ -115,6 +115,9 @@ row.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd)
 }</script><script>/* small touches: sideways bounce, spray paint, rotating logos, closing line, moving strip */
 {
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// snapping starts with the first touch, scroll or key: on during loading, Safari can open the row on a random card
+{const E=['pointerdown','touchstart','wheel','keydown'],on=()=>{for(const e of E)removeEventListener(e,on,true);for(const [q,t] of [['#v-home .row','x mandatory'],['.shelf-r','x proximity']])for(const r of document.querySelectorAll(q))r.style.scrollSnapType=t};
+for(const e of E)addEventListener(e,on,{capture:true,passive:true})}
 // bounce: each card springs a little ahead of the scroll, then settles
 if(!calm)for(const [r,q] of [[document.querySelector('#v-home .row')||document.createElement('div'),'.in'],...[...document.querySelectorAll('.shelf-r')].map(r=>[r,'img'])]){
   const it=[...r.querySelectorAll(q)].map(e=>({e,x:0,v:0}));let last=r.scrollLeft,sv=0,edge=0,on=false,t0=0,idle=0;
