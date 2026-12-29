@@ -34,19 +34,6 @@ interface Card {
 
 const CARDS: Card[] = [
   {
-    name: "Mountain Crane",
-    img: "mountain-eticket",
-    small: "mountain-eticket-m",
-    h: 1080,
-    pos: "50% 50%",
-    alt: "Three phones showing the Mountain Crane app: job steps, the e-ticket list and the company store",
-    logo: ["lg-mountain", 435, 240, 1.7],
-    line: "I designed e-tickets and a store to match their existing app",
-    tags: ["Mobile app", "Design"],
-    page: "/work/mountain-crane",
-    site: "https://www.mountaincrane.com",
-  },
-  {
     name: "EDM Social",
     img: "hero-edm",
     small: "hero-edm-m",
@@ -78,7 +65,6 @@ const LOGOS: [file: string, name: string, size: number, w: number, h: number][] 
   ["lg-strider.webp", "Strider", 32, 458, 125],
   ["lg-arbitersports.webp", "Arbiter", 21, 774, 128],
   ["lg-verb.webp", "Verb", 24, 390, 122],
-  ["lg-mountain.webp", "Mountain Crane", 46, 435, 240],
   ["lg-edm.webp", "EDM Social", 34, 602, 200],
   ["lg-boostability.webp", "Boostability", 26, 698, 128],
   ["lg-soundconcepts.svg", "Sound Concepts", 20, 351, 50],
@@ -314,7 +300,7 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <Scripts page="home" />
+      <Scripts />
     </Shell>
   );
 }

@@ -289,7 +289,7 @@ export const COMPARISON = {
 export const STACK = ["Next.js", "React Native", "Expo", "Flutter", "Supabase", "Vercel", "Stripe", "Figma", "Claude Code", "Cursor"];
 
 // Companies where Michael led design. Text wordmarks, no logo files needed.
-export const LED_DESIGN_AT = ["Strider Technologies", "ArbiterSports", "Verb", "WISEcode", "Mountain Crane"];
+export const LED_DESIGN_AT = ["Strider Technologies", "ArbiterSports", "Verb", "WISEcode"];
 
 // Simplified pricing (modeled on Designjoy: one big price, a plain
 // "what you get" list, one button). Two plans plus a text-only add-on row.
@@ -390,7 +390,6 @@ export const COMPANY_LOGOS = [
   { name: "Arbiter", src: "/brand/logos/arbitersports.svg", h: 18 },
   { name: "Verb", src: "/brand/logos/verb.svg", h: 20 },
   { name: "WISEcode", src: "/brand/logos/wisecode.svg", h: 22 },
-  { name: "Mountain Crane", src: "/brand/logos/mountaincrane.png", h: 34 },
 ];
 
 export const TOOL_LOGOS = [

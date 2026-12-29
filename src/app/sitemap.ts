@@ -6,7 +6,6 @@ const BASE = "https://davismakes.com";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${BASE}/`, lastModified: "2026-12-29" },
-    { url: `${BASE}/work/mountain-crane`, lastModified: "2026-12-29" },
     { url: `${BASE}/work/elevation`, lastModified: "2026-12-29" },
   ];
 }

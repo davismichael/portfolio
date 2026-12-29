@@ -10,11 +10,10 @@ interface Props {
   lead: string;
   site: string;
   siteLabel: string;
-  next: { href: string; name: string };
   children: ReactNode;
 }
 
-export default function CasePage({ title, lead, site, siteLabel, next, children }: Props) {
+export default function CasePage({ title, lead, site, siteLabel, children }: Props) {
   return (
     <Shell>
       <main id="main" className="sec case">
@@ -28,7 +27,7 @@ export default function CasePage({ title, lead, site, siteLabel, next, children 
         </div>
         <div className="links2">
           <a className="out" href={site} target="_blank" rel="noopener">{siteLabel}<LeaveIcon /></a>
-          <a className="back" href={next.href}>Next: {next.name} →</a>
+          <a className="back" href="/#work">All work →</a>
         </div>
       </main>
     </Shell>
