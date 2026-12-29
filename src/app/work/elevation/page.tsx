@@ -23,6 +23,7 @@ export default function Elevation() {
       lead="Elevation Digital Management runs social media for hotels, resorts and restaurants. I designed and built their website, start to finish."
       site="https://edmsocial.com"
       siteLabel="Open website"
+      next={{ href: "/work/mountain-crane", name: "Mountain Crane" }}
     >
       <a className="out open" href="https://edmsocial.com" target="_blank" rel="noopener">Open website<LeaveIcon /></a>
       <div className="two2">

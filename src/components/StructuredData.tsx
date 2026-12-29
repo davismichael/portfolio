@@ -60,7 +60,7 @@ export default function StructuredData() {
     alternateName: "Michael A. Davis",
     jobTitle: "Product designer and developer",
     description:
-      "Senior product design leader with 12+ years shipping software. Builds mobile and web apps end to end. Founder of BreakOff, a screen time app on the App Store and Google Play. Has led design at Strider, Arbiter, and Verb. Freelance clients include Elevation Digital Management.",
+      "Senior product design leader with 12+ years shipping software. Builds mobile and web apps end to end. Founder of BreakOff, a screen time app on the App Store and Google Play. Has led design at Strider, Arbiter, and Verb. Freelance clients include Mountain Crane and Elevation Digital Management.",
     url: BASE,
     worksFor: { "@id": `${BASE}/#business` },
     address: { "@type": "PostalAddress", addressLocality: "Salt Lake City", addressRegion: "UT", addressCountry: "US" },
