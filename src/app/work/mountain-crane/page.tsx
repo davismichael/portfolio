@@ -48,7 +48,7 @@ export default function MountainCrane() {
   return (
     <CasePage
       title="Three tabs became one timeline."
-      lead="Mountain Crane’s crews run every job on an e-ticket: hours, safety checks and customer signatures. The old one lived in a third-party app. I learned how a ticket moves from the yard to payroll, then designed the new version for their own app."
+      lead="Mountain Crane’s crews run every job on an e-ticket: hours, safety checks and customer signatures. The old one lived in a third-party app. They already had a mobile app of their own, so I designed the new e-tickets and a store to live inside it and match its style."
       site="https://www.mountaincrane.com"
       siteLabel="Mountain Crane, the company"
       next={{ href: "/work/elevation", name: "Elevation" }}

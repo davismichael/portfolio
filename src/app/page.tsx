@@ -41,7 +41,7 @@ const CARDS: Card[] = [
     pos: "50% 50%",
     alt: "Three phones showing the Mountain Crane app: job steps, the e-ticket list and the company store",
     logo: ["lg-mountain", 435, 240, 1.7],
-    line: "I designed the e-tickets and the store in their crew app",
+    line: "I designed e-tickets and a store to match their existing app",
     tags: ["Mobile app", "Design"],
     page: "/work/mountain-crane",
     site: "https://www.mountaincrane.com",
