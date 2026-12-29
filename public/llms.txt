@@ -4,7 +4,13 @@
 
 ## Who
 
-Michael Davis. 12+ years shipping software. Senior product design leader who builds mobile and web apps end to end. Founder of BreakOff, a screen time app on the App Store and Google Play. Has led design at Strider, Arbiter, Verb, and Mountain Crane.
+Michael Davis. 12+ years shipping software. Senior product design leader who builds mobile and web apps end to end. Founder of BreakOff, a screen time app on the App Store and Google Play. Has led design at Strider, Arbiter, and Verb. Freelance clients include Mountain Crane and Elevation Digital Management.
+
+## Recent work
+
+- [Mountain Crane](https://davismakes.com/work/mountain-crane): freelance design for a Salt Lake City crane company. Redesigned the crews' e-tickets and designed a store, both to match the company's existing mobile app. Includes before and after screens and a prototype to tap through.
+- [Elevation Digital Management](https://davismakes.com/work/elevation): website for a hotel and restaurant social media agency, designed and built start to finish. Live at https://edmsocial.com
+- [BreakOff](https://breakoff.io): Michael's own screen time app, on the App Store and Google Play.
 
 ## Services and pricing (USD, published)
 
