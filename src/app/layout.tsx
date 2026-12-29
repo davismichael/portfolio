@@ -12,27 +12,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Davis Makes | Apps and websites, designed and shipped",
+  title: "Fixed-price app and website development | Davis Makes",
   description:
-    "Fixed-price apps and websites for founders and small businesses. One senior designer who writes the code. Live in 2 to 6 weeks. You own every line.",
+    "Fixed-price apps and websites for founders and small businesses. One senior designer in Salt Lake City who writes the code. Live in 2 to 6 weeks.",
   metadataBase: new URL("https://davismakes.com"),
   alternates: { canonical: "/" },
   verification: {
     google: "M96M0VHUpcr0KfuvK29ma98AbXOCH2Uy-R8kwjM9oEI",
     other: { "msvalidate.01": "870D4E890DA0ADD56700466ABA145B94" },
   },
-  keywords: [
-    "app developer Salt Lake City",
-    "MVP development",
-    "fixed price app development",
-    "website designer Utah",
-    "product designer who codes",
-    "iOS app developer for startups",
-    "Next.js developer",
-    "React Native developer",
-    "Flutter developer",
-    "AI-assisted development",
-  ],
   authors: [{ name: "Michael Davis", url: "https://davismakes.com" }],
   creator: "Michael Davis",
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },

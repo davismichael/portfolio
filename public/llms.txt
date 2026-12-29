@@ -4,7 +4,7 @@
 
 ## Who
 
-Michael Davis. 12+ years shipping software. Senior product design leader who builds mobile and web apps end to end. Shipped BreakOff (screen time app) to the App Store solo, including Apple's Family Controls review. Previously led design at Strider Technologies, ArbiterSports, Verb, WISEcode, and Mountain Crane.
+Michael Davis. 12+ years shipping software. Senior product design leader who builds mobile and web apps end to end. Founder of BreakOff, a screen time app on the App Store and Google Play. Has led design at Strider, Arbiter, Verb, and Mountain Crane.
 
 ## Services and pricing (USD, published)
 
@@ -31,5 +31,4 @@ Next.js, React Native, Expo, Flutter, Supabase, Vercel, Stripe, Figma. AI-assist
 
 Book a call: https://cal.com/davismakes/fit-call
 Site: https://davismakes.com
-Portfolio: https://davismakes.com/portfolio
 LinkedIn: https://www.linkedin.com/in/michaelausdavis/

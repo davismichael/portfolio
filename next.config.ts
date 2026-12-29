@@ -2,6 +2,13 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  // People with the link can open these; search engines leave them out.
+  // Don't also block them in robots.txt, or crawlers never see this header.
+  async headers() {
+    return ["/portfolio", "/portfolio/:path*", "/resume", "/resume/:path*", "/Michael_Davis_Resume.pdf"].map(
+      (source) => ({ source, headers: [{ key: "X-Robots-Tag", value: "noindex" }] }),
+    );
+  },
   // The resume and the portfolio are self-contained pages in public/.
   async rewrites() {
     return [
